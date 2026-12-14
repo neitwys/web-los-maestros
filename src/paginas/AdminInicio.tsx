@@ -38,6 +38,12 @@ function AdminInicio() {
             titulo: "Gestión de usuarios",
             detalle: `${totalUsuarios} usuarios registrados`,
         },
+        {
+            ruta: "/admin/mensajes",
+            icono: "bi-envelope-paper",
+            titulo: "Mensajes de contacto",
+            detalle: "Revisa las consultas recibidas",
+        },
     ];
 
     return (
@@ -54,7 +60,7 @@ function AdminInicio() {
 
             <div className="row g-4">
                 {secciones.map((seccion) => (
-                    <div className="col-12 col-md-6" key={seccion.ruta}>
+                    <div className="col-12 col-md-6 col-lg-4" key={seccion.ruta}>
                         <Link to={seccion.ruta} className="text-decoration-none">
                             <div className="card h-100 shadow-sm border-0 border-start border-4 border-warning">
                                 <div className="card-body d-flex align-items-center gap-3 p-4">

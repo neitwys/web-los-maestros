@@ -17,6 +17,7 @@ import RutaProtegida from './componentes/organismos/RutaProtegida'
 import Calculadora from './paginas/Calculadora'
 import Carrito from './paginas/Carrito'
 import NoEncontrada from './paginas/NoEncontrada'
+import AdminMensajes from './paginas/AdminMensajes'
 
 function App() {
     return (
@@ -62,6 +63,14 @@ function App() {
                     element={
                         <RutaProtegida rolRequerido="ADMIN">
                             <AdminUsuario />
+                        </RutaProtegida>
+                    }
+                />
+                <Route
+                    path="/admin/mensajes"
+                    element={
+                        <RutaProtegida rolRequerido="ADMIN">
+                            <AdminMensajes />
                         </RutaProtegida>
                     }
                 />
